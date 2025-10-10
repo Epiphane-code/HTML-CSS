@@ -36,8 +36,10 @@ body{
 .card{
     background-color: #fff;
     width: auto;
+    margin: 15px;
     height: auto;
     border-radius: 13px;
+    overflow: hidden;
 }
 .card-header{
     height: auto;
@@ -64,14 +66,14 @@ section{
     color: #fff;
 }
 .S1{
-    width: 50%;
+    flex: 1;
     background-color: #1eb8a8;
-    gap: calc(0.5vw);
+    gap: 0.5vw;
     justify-content: space-around;
 
 }
 .S2{
-    width: 50%;
+    flex: 1;
     background-color: #43d6c7
 }
 
@@ -89,9 +91,5 @@ button:hover{
 @media (max-width: 768px) {
     .card-body{
         flex-direction: column;
-    }
-    .S1, .S2{
-        width: 100%;
-    }
-    
+    }  
 }
